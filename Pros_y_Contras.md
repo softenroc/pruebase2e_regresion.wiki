@@ -14,11 +14,6 @@
 
 |Pros| Contras                                                              | 
 | --------------------------- |  ------------------------------------------------------------------------------------------------------------ |  
-| Permite realizar un seguimiento del paso a paso de las pruebas en la barra lateral de la herramienta.| Se dificulta que la aplicación ghost encuentre un elemento que se quiere probar.| 
-| Permite regresar a un punto de la prueba si es necesario.|  | 
-| Tiene una vista en la que se puede seleccionar las pruebas que se quieren ejecutar.| | 
-| Facilita la creación y ejecución de pruebas ya que tiene muchos comandos para hacerlo.| | 
-| Tiene una documentación extensa que facilita el entendimiento y aprendizaje de la herramienta, así como la solución a inquietudes que se pueden presentar.| |
-| Permite realizar acciones dentro de un elemento, por ejemplo, seleccionar un input y a partir de allí entrar y comparar el valor.| | 
-| Permite concatenar comandos, por ejemplo, en una misma linea un get para traer un campo, un clear para eliminar el contenidos, un type para darle un contenido nuevo.| |
+|| | 
+||  | 
 
