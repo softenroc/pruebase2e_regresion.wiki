@@ -3,7 +3,8 @@
 - [Funcionalidades](Funcionalidades)
 - [Funcionalidades y escenarios](Funcionalidades_y_escenarios)
 - [Pros y Contras](Pros_y_Contras)
-- [Evidencias Feature Acceso](Evidencias_Feature_Acceso)
-- [Evidencias Feature Staff](Evidencias_Feature_Staff)
-- [Evidencias Feature Pages](Evidencias_Feature_Pages)
-- [Evidencias Feature Tags](Evidencias_Feature_Tags)
+
+#### Regresiones con Kraken
+- [Video tutorial ejecucion de features en Kraken](Video_tutorial_kraken)
+- [Video tutorial ejecucion de reporte en resemble](Video_tutorial_resemble)
+- [Reporte HTML con los 5 escenarios probados con Kraken](Reporte_HTML_escenarios_kraken)
