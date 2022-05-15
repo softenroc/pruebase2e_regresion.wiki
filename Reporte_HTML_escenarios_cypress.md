@@ -1,0 +1,1 @@
+### Reporte de regresiones en formato HTML generado para 5 escenarios de Ghost v3 y Ghost v4 con Cypress y la herramienta resemble:  [Link para descargar el archivo](https://github.com/softenroc/pruebase2e_regresion/blob/master/wiki/resemble/report_5_escenarios_regresiones_con_cypress.zip)
