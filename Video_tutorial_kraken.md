@@ -1,0 +1,1 @@
+## Video tutorial para la ejecución de features con Kraken en Windows y ejemplo de ejecución de reporte HTML de regresiones con resemble: [Link video](https://web.microsoftstream.com/video/d483470a-95ea-4718-a308-85c7ada33673)
