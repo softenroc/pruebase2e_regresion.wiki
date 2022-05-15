@@ -1,0 +1,1 @@
+## Video tutorial para la ejecución que permita la generación del reporte HTML con resemble de los 5 escenarios en Ghost 3 y Ghost 4: [Link video](https://web.microsoftstream.com/video/87a8b27d-9c6b-49ee-a6d2-f04243650cd9)
