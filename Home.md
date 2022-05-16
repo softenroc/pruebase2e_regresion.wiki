@@ -13,3 +13,4 @@
 
 #### Regresiones con Cypress
 - [Reporte HTML con los 5 escenarios probados con Cypress](Reporte_HTML_escenarios_cypress)
+- [Documento detalle de las Funcionalidades tomadas para  regresiones  con resemble. Pestaña: Cypress Regresiones](https://uniandes-my.sharepoint.com/:x:/g/personal/df_rojasr1_uniandes_edu_co/Eb3LvU9h04pAgHj73KMXFDkBNN6t4TXlJhtaunoX_9zBZA)
