@@ -1,0 +1,1 @@
+## Video tutorial para la ejecución de features con Cypress en Windows: [Link video](https://web.microsoftstream.com/video/f4925626-b724-4a0c-b397-f8e51a4f0200)
