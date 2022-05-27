@@ -21,3 +21,16 @@
 - [Documento detalle de las Funcionalidades tomadas para  regresiones  con resemble. Pestaña: Cypress Regresiones](https://uniandes-my.sharepoint.com/:x:/g/personal/df_rojasr1_uniandes_edu_co/Eb3LvU9h04pAgHj73KMXFDkBNN6t4TXlJhtaunoX_9zBZA)
 - [Video tutorial ejecucion de features en Cypress](Video_tutorial_cypress)
 - [Reporte HTML con los 5 escenarios probados con cypress](Reporte_HTML_escenarios_cypress)
+
+------------------------------------
+
+### ENTREGA FINAL
+
+#### Versión final de la estrategia de pruebas
+- [Versión final de la estrategia de pruebas](Versión_final_de_la_estrategia_de_pruebas)
+
+#### Inventario de pruebas manuales
+- [Inventario de pruebas manuales](Inventario_de_pruebas_manuales)
+
+#### Presentación de la estrategia y resultados
+- [Presentación de la estrategia y resultados](Presentación_de_la_estrategia_y_resultados)
