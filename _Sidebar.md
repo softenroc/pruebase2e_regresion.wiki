@@ -18,3 +18,12 @@
 
 #### Regresiones con Cypress
 - [Reporte HTML con los 5 escenarios probados con Cypress](Reporte_HTML_escenarios_cypress)
+
+#### Versión final de la estrategia de pruebas
+- [Versión final de la estrategia de pruebas](Versión_final_de_la_estrategia_de_pruebas)
+
+#### Inventario de pruebas manuales
+- [Inventario de pruebas manuales](Inventario_de_pruebas_manuales)
+
+#### Presentación de la estrategia y resultados
+- [Presentación de la estrategia y resultados](Presentación_de_la_estrategia_y_resultados)
