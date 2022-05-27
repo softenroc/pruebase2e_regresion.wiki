@@ -9,6 +9,11 @@
 - [Funcionalidades y escenarios de la plataforma](Funcionalidades_y_escenarios)
 - [Pros y Contras prueba de regresiones con resemble](Pros_y_Contras)
 
+
+#### Pruebas de reconocimiento con Monkeys y Rippers. 
+- [Repositorio con el código fuente para ejecutar pruebas de reconocimiento de Ghost con Monkeys](https://github.com/softenroc/monkey-cypress-master-ghost)
+- [Repositorio con el código fuente para ejecutar pruebas de reconocimiento de Ghost con RIPuppet](https://github.com/softenroc/ripuppet-main-ghost)
+
 #### Regresiones con Kraken
 - [Documento detalle de las Funcionalidades tomadas para  regresiones  con resemble. Pestaña: Kraken Regresiones](https://uniandes-my.sharepoint.com/:x:/g/personal/df_rojasr1_uniandes_edu_co/Eb3LvU9h04pAgHj73KMXFDkBNN6t4TXlJhtaunoX_9zBZA)
 - [Video tutorial ejecucion de features en Kraken](Video_tutorial_kraken)
